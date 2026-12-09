@@ -1,7 +1,7 @@
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=SMPLIVERS&label=✿&color=cf92d6&style=flat-square" alt="SMPLIVERS" /> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=SMPLIVERS&label=troubled windows !!&color=5fe36c&style=flat-square" alt="SMPLIVERS" /> </p>
 
-<img src="https://file.garden/aDVwRY8XjQhuhQph/Adobe%20Express%20-%20file.png#left" width="300" align="left">
+<img src="https://file.garden/asbiBCehaEmrG7WZ/ewdfjkjhsfdskf.png#left" width="300" align="left">
 <br>
 <br>  ♡ angel  ᵒʳ acid ! 𓆩♡𓆪
 <br> disabled femme lesbian
@@ -12,7 +12,7 @@
     <tr>
       <td>
         <br>
-        ㅤ ${\textsf{\color{#d6a3ff} i'm }}$ ${\textsf{\color{#d6a3ff} exposed}}$ㅤ ${\textsf{\color{#d6a3ff} to}}$ ㅤ ${\textsf{\color{#d6a3ff} my}}$ ㅤ ${\textsf{\color{#d6a3ff} core}}$ ㅤ ${\textsf{\color{#d6a3ff} ! ! ! }}$ ${\textsf{\color{#d6a3ff} ( ⸝⸝´ ᵕ `⸝⸝)}}$
+        ㅤ ${\textsf{\color{#5fe36c} i'm }}$ ${\textsf{\color{#5fe36c} exposed}}$ㅤ ${\textsf{\color{#5fe36c} to}}$ ㅤ ${\textsf{\color{#5fe36c} my}}$ ㅤ ${\textsf{\color{#5fe36c} core}}$ ㅤ ${\textsf{\color{#5fe36c} ! ! ! }}$ ${\textsf{\color{#5fe36c} ( ⸝⸝´ ᵕ `⸝⸝)}}$
       </td>
     </tr>
     </table>
