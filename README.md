@@ -1,5 +1,5 @@
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=SMPLIVERS&label=troubled windows !!&color=5fe36c&style=flat-square" alt="SMPLIVERS" /> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=SMPLIVERS&label=computerlings&color=5fe36c&style=flat-square" alt="SMPLIVERS" /> </p>
 
 <img src="https://file.garden/asbiBCehaEmrG7WZ/ewdfjkjhsfdskf.png#left" width="300" align="left">
 <br>
